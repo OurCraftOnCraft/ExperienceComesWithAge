@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[0.14.21,)"
+license="MIT"
+
+[[mods]]
+modId="experiencecomeswithage"
+version="${jarVersion}"
+displayName="Experience Comes With Age"
+description='''
+A mod that awards experience points to all online players at regular intervals.
+Every player receives configurable XP points every configurable interval.
+'''
+authors="OurCraftOnCraft"
+
+[[dependencies.experiencecomeswithage]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,)"
+
+[[dependencies.experiencecomeswithage]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+
+
+
